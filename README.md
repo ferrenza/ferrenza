@@ -69,7 +69,7 @@
       <h3>Discord &amp; AI Projects</h3>
       <ul>
         <li><b><a href="https://top.gg/bot/1150708264607170571">Mafuyu Bot</a></b> — Feature-rich Discord bot (<a href="https://mafuyu.my.id/">mafuyu.my.id</a>)</li>
-        <li><b><a href="https://github.com/ferrenza/Motion-Ime-Ai">Motion Ime AI</a></b> — AI API &amp; Discord integration (<a href="https://discord.gg/Pa4sGPaf9W">join server</a>)</li>
+        <li><b><a href="https://github.com/motionime-tech/Motion-Ime-Ai">Motion Ime AI</a></b> — AI API &amp; Discord integration (<a href="https://discord.gg/Pa4sGPaf9W">join server</a>)</li>
         <li><b><a href="https://github.com/ferrenza/Automod_BlacklistWord">Automod BlacklistWord</a></b> — Discord moderation system</li>
       </ul>
     </td>
