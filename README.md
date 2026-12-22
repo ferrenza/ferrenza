@@ -59,22 +59,26 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/ferrenza/Viper4PC">Viper4PC</a></h3>
-      <p>Pure Windows x64 sAPO port of ViPER4Android (ViPERDSP) bringing advanced system-wide audio DSP and equalization to Windows PCs.</p>
+      <a href="https://github.com/ferrenza/Viper4PC">
+        <img src="https://raw.githubusercontent.com/ferrenza/Viper4PC/main/docs/assets/logo.svg" alt="Viper4PC — Pure Windows x64 sAPO Port of ViPER4Android" width="100%" />
+      </a>
+      <p><b><a href="https://github.com/ferrenza/Viper4PC">Viper4PC</a></b></p>
+      <p>Pure Windows x64 sAPO port of ViPER4Android (ViPERDSP) bringing all 24 real-time audio DSP effects natively into <code>audiodg.exe</code> with a lightweight DirectX 11 control app.</p>
       <p>
-        <img src="https://img.shields.io/badge/C%2B%2B-sAPO%20%2F%20DSP-16A34A?style=flat-square&labelColor=181C24" alt="C++ sAPO DSP" />
-        <img src="https://img.shields.io/badge/OS-Windows%20x64-0078D4?style=flat-square&labelColor=181C24" alt="Windows x64" />
+        <a href="https://github.com/ferrenza/Viper4PC/releases/latest"><img src="https://img.shields.io/badge/Download-Latest%20Release-059669?style=flat-square&labelColor=181C24" alt="Download Viper4PC" /></a>
+        <img src="https://img.shields.io/badge/C%2B%2B-sAPO%20%2F%20DSP-0891B2?style=flat-square&labelColor=181C24" alt="C++ sAPO DSP" />
       </p>
-      <br/>
-      <h3>Discord &amp; AI Projects</h3>
-      <ul>
-        <li><b><a href="https://top.gg/bot/1150708264607170571">Mafuyu Bot</a></b> — Feature-rich Discord bot (<a href="https://mafuyu.my.id/">mafuyu.my.id</a>)</li>
-        <li><b><a href="https://github.com/motionime-tech/Motion-Ime-Ai">Motion Ime AI</a></b> — AI API &amp; Discord integration (<a href="https://discord.gg/Pa4sGPaf9W">join server</a>)</li>
-        <li><b><a href="https://github.com/ferrenza/Automod_BlacklistWord">Automod BlacklistWord</a></b> — Discord moderation system</li>
-      </ul>
     </td>
   </tr>
 </table>
+
+### Discord &amp; AI Projects
+
+<ul>
+  <li><b><a href="https://top.gg/bot/1150708264607170571">Mafuyu Bot</a></b> — Feature-rich Discord bot (<a href="https://mafuyu.my.id/">mafuyu.my.id</a>)</li>
+  <li><b><a href="https://github.com/motionime-tech/Motion-Ime-Ai">Motion Ime AI</a></b> — AI API &amp; Discord integration (<a href="https://discord.gg/Pa4sGPaf9W">join server</a>)</li>
+  <li><b><a href="https://github.com/ferrenza/Automod_BlacklistWord">Automod BlacklistWord</a></b> — Discord moderation system</li>
+</ul>
 
 <div align="center">
   <a href="https://top.gg/bot/1150708264607170571">
